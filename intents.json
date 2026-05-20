@@ -1,0 +1,42 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["Hi", "Hello", "Hey", "Good morning"],
+      "responses": [
+        "Hello! How can I help you?",
+        "Hi there! Welcome to our website."
+      ]
+    },
+    {
+      "tag": "product",
+      "patterns": [
+        "Tell me about your services",
+        "What products do you offer?",
+        "Services"
+      ],
+      "responses": [
+        "We provide AI chatbot solutions and web development services."
+      ]
+    },
+    {
+      "tag": "pricing",
+      "patterns": [
+        "What is the pricing?",
+        "Price details",
+        "Cost"
+      ],
+      "responses": [
+        "Our pricing depends on project requirements. Contact support for details."
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["Bye", "See you", "Goodbye"],
+      "responses": [
+        "Goodbye! Have a nice day.",
+        "See you soon!"
+      ]
+    }
+  ]
+}
